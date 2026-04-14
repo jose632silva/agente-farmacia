@@ -1,0 +1,12 @@
+agno
+openai
+groq
+python-dotenv
+chromadb
+fastapi
+uvicorn
+ag-ui-protocol
+pypdf2
+sqlalchemy
+pypdf
+chonkie
